@@ -3,7 +3,7 @@
 |---|---|---|---|---|
 | 1 | Tizimga kirish | ✅ | ✅ | ✅ |
 | 2 | Ro‘yxatdan o‘tish | ✅ | ❌ | ❌ |
-| 3 | Darsliklarni yuklash | ❌ | ❌ | ❌ |
+| 3 | O‘quv materiallarini qidirish | ✅ | ✅ | ✅ |
 | 4 | PDF yuklash | ❌ | ✅ | ✅ |
 | 5 | PDF o‘qish | ✅ | ✅ | ✅ |
 | 6 | Test ishlash | ✅ | ❌ | ❌ |
